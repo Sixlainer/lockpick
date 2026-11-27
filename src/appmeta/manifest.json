@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.sixlainer.lockpick",
+  "name": "Lockpick",
+  "version": "1.0.0",
+  "api_version": "27.15.0",
+  "description": "Three locks to open by ear",
+  "author": "Sixlainer",
+  "heap_size_kib": 512
+}
